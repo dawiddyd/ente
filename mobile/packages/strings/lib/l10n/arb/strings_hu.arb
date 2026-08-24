@@ -424,9 +424,7 @@
   },
   "developerSettingsWarning": "Biztos vagy benne, hogy módosítani szeretnéd a fejlesztői beállításokat?",
   "deviceInfo": "Eszköz információ",
-  "deviceLockExplanation": "Kapcsold ki az eszköz képernyőzárolását, amikor az Ente az előtérben van, és mentés folyamatban van. Ez általában nem szükséges, de segíthet abban, hogy a nagy feltöltések és a nagy könyvtárak kezdeti importjai gyorsabban teljesítsenek.",
   "digits": "Számjegyek",
-  "disableAutoLock": "Automatikus zár letiltása",
   "disableDownloadWarningBody": "A nézők továbbra is készíthetnek képernyőképeket, vagy menthetnek másolatot a fotóidról külső eszközök segítségével",
   "disableDownloadWarningTitle": "Kérjük, vedd figyelembe",
   "disableLinkMessage": "Ez eltávolítja a(z) \"{albumName}\" eléréséhez szükséges nyilvános linket.",
@@ -1307,8 +1305,6 @@
     "description": "Label for save button"
   },
   "saveCode": "Kód mentése",
-  "saveDocumentDescription": "Toltse fel fontos dokumentumait.",
-  "saveDocumentTitle": "Dokumentum",
   "saveKey": "Kulcs mentése",
   "@saveKey": {
     "description": "Save key button label"

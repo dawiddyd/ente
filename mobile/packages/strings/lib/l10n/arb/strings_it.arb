@@ -1006,11 +1006,9 @@
   "@deviceLockEnablePreSteps": {
     "description": "Instructions for enabling device lock"
   },
-  "deviceLockExplanation": "Disabilita il blocco schermo del dispositivo quando Ente è in primo piano e c'è un backup in corso. Questo normalmente non è necessario ma può aiutare a completare più velocemente grossi caricamenti e l'importazione iniziale di grandi librerie.",
   "deviceNotFound": "Dispositivo non trovato",
   "didYouKnow": "Lo sapevi che?",
   "digits": "Cifre",
-  "disableAutoLock": "Disabilita blocco automatico",
   "disableBackup": "Disattiva i backup",
   "disableDownloadWarningBody": "I visualizzatori possono scattare screenshot o salvare una copia delle foto utilizzando strumenti esterni",
   "disableDownloadWarningTitle": "Nota bene",
@@ -3028,8 +3026,6 @@
   "saveCollage": "Salva il collage",
   "saveContact": "Salva il contatto",
   "saveCopy": "Salva una copia",
-  "saveDocumentDescription": "Carica documenti importanti.",
-  "saveDocumentTitle": "Documento",
   "saveKey": "Salva chiave",
   "@saveKey": {
     "description": "Save key button label"

@@ -810,11 +810,9 @@
   "@deviceLockEnablePreSteps": {
     "description": "Instructions for enabling device lock"
   },
-  "deviceLockExplanation": "جب Ente فور گراؤنڈ میں ہو اور بیک اپ جاری ہو تو ڈیوائس اسکرین لاک کو غیر فعال کریں. اس کی عام طور پر ضرورت نہیں ہوتی، لیکن بڑی اپ لوڈز اور بڑی لائبریریوں کی ابتدائی درآمدات کو تیزی سے مکمل کرنے میں مدد مل سکتی ہے.",
   "deviceNotFound": "ڈیوائس نہیں ملی",
   "didYouKnow": "کیا آپ جانتے ہیں؟",
   "digits": "ہندسے",
-  "disableAutoLock": "آٹو لاک غیر فعال کریں",
   "disableDownloadWarningBody": "ناظرین اب بھی اسکرین شاٹس لے سکتے ہیں یا بیرونی ٹولز کا استعمال کرتے ہوئے آپ کی تصاویر کی کاپی محفوظ کر سکتے ہیں",
   "disableDownloadWarningTitle": "براہ کرم نوٹ کریں",
   "disableLinkMessage": "یہ \"{albumName}\" تک رسائی کے لیے عوامی لنک کو ہٹا دے گا.",

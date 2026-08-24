@@ -1081,11 +1081,9 @@
   "@deviceLockEnablePreSteps": {
     "description": "Instructions for enabling device lock"
   },
-  "deviceLockExplanation": "Desativa o bloqueio de tela se o Ente estiver de fundo e uma cópia de segurança ainda estiver em andamento. Às vezes, isso não é necessário, mas ajuda a agilizar envios grandes e importações iniciais de bibliotecas maiores.",
   "deviceNotFound": "Dispositivo não encontrado",
   "didYouKnow": "Você sabia?",
   "digits": "Dígitos",
-  "disableAutoLock": "Desativar bloqueio automático",
   "disableBackup": "Desativar backup",
   "disableDownloadWarningBody": "Os visualizadores podem fazer capturas de tela ou salvar uma cópia de suas fotos usando ferramentas externas",
   "disableDownloadWarningTitle": "Por favor, saiba que",

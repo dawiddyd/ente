@@ -1,10 +1,15 @@
 {
   "about": "אודות",
+  "acceptTrustInvite": "קבל הזמנה",
   "account": "חשבון",
+  "accountCredentials": "סוד",
+  "accountRecovery": "שחזור חשבון",
   "activeSessions": "חיבורים פעילים",
   "@activeSessions": {
     "description": "Title for active sessions page"
   },
+  "add": "להוסיף",
+  "addAdmin": "הוספת מנהל",
   "addANewEmail": "הוסף דוא\"ל חדש",
   "addCode": "הוסף קוד",
   "addCollaborator": "הוסף משתף פעולה",
@@ -12,10 +17,30 @@
   "addingToFavorites": "מוסיף למועדפים...",
   "addLocationButton": "הוסף",
   "addMore": "הוסף עוד",
+  "addName": "הוסף שם",
+  "addNew": "הוסף חדש",
+  "@addNew": {
+    "description": "Text to add a new item (location tag, album, caption etc)"
+  },
+  "addNewEmail": "הוסף דוא\"ל חדש",
+  "addPage": "הוסף עמוד",
+  "@addPage": {
+    "description": "Button to capture another page in the document scanner"
+  },
+  "addParticipants": "הוסף משתתפים",
+  "addPerson": "הוסף אדם",
+  "@addPerson": {
+    "description": "Title for the manual tagging flow where user selects a person to tag files with."
+  },
   "addPhotos": "הוסף תמונות",
+  "addSelected": "הוסף נבחרים",
   "addTag": "הוספת תגית",
+  "addTo": "הוסף ל",
   "addToAlbum": "הוסף לאלבום",
+  "addToEnte": "הוסף ל-ente",
   "addViewer": "הוסף צופה",
+  "admin": "מנהל",
+  "admins": "מנהלים",
   "advanced": "מתקדם",
   "after1Day": "אחרי יום 1",
   "after1Hour": "אחרי שעה 1",
@@ -288,7 +313,6 @@
   "@deviceLockEnablePreSteps": {
     "description": "Instructions for enabling device lock"
   },
-  "disableAutoLock": "השבת נעילה אוטומטית",
   "disableDownloadWarningBody": "צופים יכולים עדיין לקחת צילומי מסך או לשמור עותק של התמונות שלך בעזרת כלים חיצוניים",
   "disableDownloadWarningTitle": "שים לב",
   "disableLinkMessage": "זה יסיר את הלינק הפומבי שדרכו ניתן לגשת ל\"{albumName}\".",

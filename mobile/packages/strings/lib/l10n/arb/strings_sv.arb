@@ -5,12 +5,22 @@
   "accountCredentials": "Säkerhetsnyckel",
   "accountCredentialsDescription": "Bevara kontoinloggningar.",
   "accountIsAlreadyConfigured": "Kontot är redan konfigurerat.",
+  "accountOwnerPersonAppbarTitle": "{title} (jag)",
+  "@accountOwnerPersonAppbarTitle": {
+    "description": "Title of appbar for account owner person",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
   "activeSessions": "Aktiva sessioner",
   "@activeSessions": {
     "description": "Title for active sessions page"
   },
   "add": "Lägg till",
   "addAdmin": "Lägg till administratör",
+  "addANameAndPhoto": "Lägg till ett namn och foto",
   "addANewEmail": "Lägg till en ny e-postadress",
   "addCode": "Lägg till kod",
   "addCollaborator": "Lägg till samarbetspartner",
@@ -22,13 +32,21 @@
     }
   },
   "addedToQueue": "Tillagd i kön",
-  "addEmail": "Laegg till e-post",
+  "addEmail": "Lägg till e-post",
   "addFiles": "Lägg till filer",
   "addFromDevice": "Lägg till från enhet",
   "addingPhotos": "Lägger till foton",
   "addingToFavorites": "Lägger till bland favoriter...",
+  "addItem": "{count, plural, one{Lägg till objekt} other{Lägg till objekt}}",
+  "@addItem": {
+    "description": "Page title while adding one or more items to album",
+    "placeholders": {
+      "count": {}
+    }
+  },
   "addLocation": "Lägg till plats",
   "addLocationButton": "Lägg till",
+  "addMember": "Lägg till medlem",
   "addMore": "Lägg till fler",
   "addMoreAdmins": "Lägg till fler administratörer",
   "addName": "Lägg till namn",
@@ -36,7 +54,8 @@
   "@addNew": {
     "description": "Text to add a new item (location tag, album, caption etc)"
   },
-  "addNewEmail": "Laegg till ny e-post",
+  "addNewEmail": "Lägg till ny e-post",
+  "addOns": "Tillägg",
   "addOnValidTill": "Ditt {storageAmount} tillägg är giltigt till {endDate}",
   "@addOnValidTill": {
     "placeholders": {
@@ -44,8 +63,17 @@
       "storageAmount": {}
     }
   },
+  "addPage": "Lägg till sida",
+  "@addPage": {
+    "description": "Button to capture another page in the document scanner"
+  },
   "addParticipants": "Lägg till deltagare",
+  "addPerson": "Lägg till person",
+  "@addPerson": {
+    "description": "Title for the manual tagging flow where user selects a person to tag files with."
+  },
   "addPhotos": "Lägg till foton",
+  "addSelected": "Lägg till markerade",
   "addTag": "Lägg till etikett",
   "addToAlbum": "Lägg till i album",
   "addToCollection": "Laegg till i samling",
@@ -69,15 +97,34 @@
   "after1Month": "Om en månad",
   "after1Week": "Om en vecka",
   "after1Year": "Om ett år",
+  "albumDescriptionHint": "Ange en beskrivning för det här albumet",
+  "albumEditsWillNotBeSaved": "Dina ändringar i det här albumet kommer inte att sparas.",
   "albumLayout": "Albumets layout",
+  "albumName": "Albumnamn",
   "albumOwner": "Ägare",
   "@albumOwner": {
     "description": "Role of the album owner"
   },
   "albums": "Album",
+  "albumsCount": "{count, plural, one{{count} album} other{{count} album}}",
+  "@albumsCount": {
+    "description": "Number of albums with pluralization",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "albumsOnDevicePermissionCta": "Tillåt åtkomst",
+  "albumsOnDevicePermissionFeatureAllowAccessFaceRecognition": "Tillåt Ente att komma åt och organisera dina foton med ansiktsigenkänning",
+  "albumsOnEnteEmptyFeaturePrivacy": "Fullständig integritet med totalsträckskryptering",
+  "albumsOnEnteEmptyTitle": "Säkerhetskopiera dina minnen",
+  "albumsSharedEmptyTitle": "Dela dina minnen",
+  "albumsWidgetDesc": "Markera de album du vill ska synas på startskärmen.",
   "albumTitle": "Albumtitel",
   "albumUpdated": "Album uppdaterat",
   "algorithm": "Algoritm",
+  "align": "Justera",
   "all": "Alla",
   "allClear": "✨ Allt klart",
   "allFilesAlreadyMarkedAsImportant": "Alla objekt aer redan markerade som viktiga",
@@ -95,7 +142,10 @@
     "description": "Shown when the All tab has no active codes but Trash contains codes"
   },
   "almostDone": "Nästan klar...",
+  "alreadyAdded": "Redan tillagd",
+  "alreadyHaveAnAccount": "Har du redan ett konto?",
   "analysis": "Analys",
+  "and1Other": "och 1 till",
   "androidBiometricHint": "Verifiera identitet",
   "@androidBiometricHint": {
     "description": "Hint message advising the user how to authenticate with biometrics. It is used on Android side. Maximum 60 characters."
@@ -108,7 +158,20 @@
   "@androidSignInTitle": {
     "description": "Message showed as a title in a dialog which indicates the user that they need to scan biometric to continue. It is used on Android side. Maximum 60 characters."
   },
+  "andXOthers": "och {count} till",
+  "@andXOthers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "aNewVersionOfEnteIsAvailable": "En ny version av Ente är tillgänglig.",
+  "anythingElse": "Något annat?",
+  "@anythingElse": {
+    "description": "Label for optional account deletion feedback"
+  },
+  "appearance": "Utseende",
   "appIcon": "Appikon",
   "appleId": "Apple ID",
   "appLock": "Applås",
@@ -125,18 +188,30 @@
   "apply": "Verkställ",
   "applyCodeTitle": "Använd kod",
   "appstoreSubscription": "AppStore-prenumeration",
+  "appVersion": "Version {versionValue}",
+  "@appVersion": {
+    "placeholders": {
+      "versionValue": {}
+    }
+  },
   "architecture": "Designa ikoner",
   "archive": "Arkiv",
   "@archive": {
     "description": "Action of 'Archiving' an element"
   },
   "archiveAlbum": "Arkivera album",
+  "archiveCollectionName": "Arkiv",
+  "@archiveCollectionName": {
+    "description": "Name of the 'Archive' collection"
+  },
+  "archivedItemsWillShowUpHere": "Arkiverade objekt kommer att visas här",
   "archiving": "Arkiverar...",
   "areThey": "Är de ",
   "areYouSure": "Aer du saeker?",
   "@areYouSure": {
     "description": "Confirmation dialog title"
   },
+  "areYouSureDeleteFiles": "Är du säker på att du vill radera de här filerna?",
   "areYouSureThatYouWantToLeaveTheFamily": "Är du säker på att du vill lämna familjen?",
   "areYouSureYouWantToCancel": "Är du säker på att du vill avbryta?",
   "areYouSureYouWantToChangeYourPlan": "Är du säker på att du vill ändra din plan?",
@@ -147,7 +222,9 @@
   },
   "areYouSureYouWantToRenew": "Är du säker på att du vill förnya?",
   "artisticPortraits": "Konstnärliga porträtt",
+  "askAQuestion": "Ställ en fråga",
   "askCancelReason": "Din prenumeration avbröts. Vill du dela anledningen?",
+  "attachLogs": "Bifoga loggar",
   "authenticateGeneric": "Vänligen autentisera",
   "authenticating": "Autentiserar...",
   "authenticationSuccessful": "Autentisering lyckades!",
@@ -159,6 +236,7 @@
   "authToChangeYourPassword": "Autentisera för att ändra ditt lösenord",
   "authToConfigureTwofactorAuthentication": "Vänligen autentisera för att konfigurera tvåfaktorsautentisering",
   "authToExportCodes": "Autentisera för att exportera dina koder",
+  "authToInitiateAccountDeletion": "Lås upp för att radera ditt konto",
   "authToInitiateSignIn": "Vänligen autentisera för att initiera inloggning för säkerhetskopiering.",
   "authToManageLegacy": "Autentisera foer att hantera dina betrodda kontakter",
   "authToSetBackupPassword": "Autentisera för att ange lösenord för säkerhetskopia",
@@ -178,11 +256,20 @@
   "backedUpFolders": "Säkerhetskopiera mappar",
   "background": "Bakgrund",
   "backup": "Säkerhetskopiera",
+  "backupAndSync": "Säkerhetskopiera och synkronisera",
   "backupCreated": "Säkerhetskopia skapad!",
   "backupFailed": "Säkerhetskopiering misslyckades",
   "backupFile": "Säkerhetskopiera fil",
   "backupFolderLabel": "Mapp för säkerhetskopia:",
   "backupLocationChoiceDescription": "Vart vill du spara dina säkerhetskopior?",
+  "backupModeFinishYourBackup": "Slutför din säkerhetskopia",
+  "backupModeKeepAppOpen": "Håll appen öppen",
+  "backupModeNoBackupInProgress": "Ingen säkerhetskopiering pågår",
+  "backupModeScreenWillDim": "Skärmen tonar ned automatiskt för att spara batteri",
+  "backupOnlyNewPhotos": "Säkerhetskopiera endast nya bilder",
+  "backupOnlyNewPhotosAllFoldersSelected": "Alla mappar är markerade för säkerhetskopiering.\n\nDu kan fortsätta nu eller uppdatera markerade mappar.",
+  "backupOnlyNewPhotosNoFoldersSelectedContinue": "Inga mappar är markerade för säkerhetskopiering.\n\nDu kan fortsätta nu eller uppdatera markerade mappar.",
+  "backupOnlyNewPhotosNoFoldersSelectedRequire": "Inga mappar är markerade för säkerhetskopiering.\n\nVänligen markera mappar för att fortsätta.",
   "backupOverMobileData": "Säkerhetskopiera via mobildata",
   "backupPasswordCleared": "Säkerhetskopians lösenord rensat",
   "backupPasswordHint": "Din säkerhetskopia krypteras med detta lösenord.",
@@ -197,9 +284,14 @@
   "bothIssuerAndAccountCanNotBeEmpty": "Både utgivare och konto kan inte vara tomma",
   "cachedData": "Cachelagrad data",
   "calculating": "Beräknar...",
+  "camera": "Kamera",
   "cancel": "Avbryt",
   "@cancel": {
     "description": "Cancel button label"
+  },
+  "cancelInvite": "Avbryt inbjudan",
+  "@cancelInvite": {
+    "description": "Title for cancel invite confirmation dialog"
   },
   "cancelOtherSubscription": "Vänligen avbryt din befintliga prenumeration från {paymentProvider} först",
   "@cancelOtherSubscription": {
@@ -230,10 +322,12 @@
       "user": {}
     }
   },
-  "cannotDeleteSharedFiles": "Kan inte ta bort delade filer",
+  "cannotDeleteSharedFiles": "Kan inte radera delade filer",
   "canNotOpenBody": "Tyvärr kan detta album inte öppnas i appen.",
   "canNotOpenTitle": "Kan inte öppna det här albumet",
   "canOnlyRemoveFilesOwnedByYou": "Kan endast ta bort filer som ägs av dig",
+  "cat": "Katt",
+  "centerPoint": "Mittpunkt",
   "changeEmail": "Ändra e-postadress",
   "@changeEmail": {
     "description": "Change email button label"
@@ -254,14 +348,16 @@
     "description": "Check status button label"
   },
   "chooseBackupLocation": "Välj en plats för säkerhetskopior",
-  "chooseFromAnExistingContact": "Vaelj fraan en befintlig kontakt",
+  "chooseFromAnExistingContact": "Välj från en befintlig kontakt",
   "chooseIcon": "Välj ikon",
   "city": "I staden",
   "cleanUncategorized": "Rensa okategoriserade",
   "clearAllFilters": "Rensa alla filter",
   "clearBackupFolder": "Rensa säkerhetskopieringsmappen",
   "clearBackupPassword": "Ta bort lösenordet för säkerhetskopian",
-  "clearingTrash": "Toemmer papperskorgen...",
+  "clearCaches": "Rensa cache",
+  "clearingTrash": "Tömmer papperskorgen...",
+  "clearSelection": "Rensa markering",
   "close": "Stäng",
   "closeBy": "Stäng",
   "@closeBy": {
@@ -275,7 +371,7 @@
   "collaborator": "Samarbetspartner",
   "collaboratorsCanAddPhotosAndVideosToTheSharedAlbum": "Samarbetspartner kan lägga till foton och videor till det delade albumet.",
   "collageSaved": "Kollage sparat i galleriet",
-  "collectionCannotBeDeleted": "Denna samling kan inte tas bort",
+  "collectionCannotBeDeleted": "Den här samlingen kunde inte raderas",
   "collectionCannotBeEdited": "Denna samling kan inte redigeras",
   "collectionCannotBeShared": "Denna samling kan inte delas",
   "collectionDeletedSuccessfully": "Samlingen togs bort",
@@ -285,6 +381,27 @@
   "collections": "Samlingar",
   "collectPhotos": "Samla in foton",
   "color": "Färg",
+  "commentedOnAPhoto": "kommenterade på ett foto",
+  "@commentedOnAPhoto": {
+    "description": "Social notification action text shown after a person's name, for example 'John commented on a photo'. Make sure the translation reads naturally with a name before it, and do not capitalize the first letter."
+  },
+  "commentedOnAVideo": "kommenterade på en video",
+  "@commentedOnAVideo": {
+    "description": "Social notification action text shown after a person's name, for example 'John commented on a video'. Make sure the translation reads naturally with a name before it, and do not capitalize the first letter."
+  },
+  "commentedOnYourPhoto": "kommenterade på ditt foto",
+  "@commentedOnYourPhoto": {
+    "description": "Social notification action text shown after a person's name, for example 'John commented on your photo'. Make sure the translation reads naturally with a name before it, and do not capitalize the first letter."
+  },
+  "commentedOnYourVideo": "kommenterade på din video",
+  "@commentedOnYourVideo": {
+    "description": "Social notification action text shown after a person's name, for example 'John commented on your video'. Make sure the translation reads naturally with a name before it, and do not capitalize the first letter."
+  },
+  "commentHint": "Säg något trevligt!",
+  "@commentHint": {
+    "description": "Placeholder text for comment input field"
+  },
+  "comments": "Kommentarer",
   "compactMode": "Kompakt läge",
   "comparingImageDetails": "Jämför bilddetaljer...",
   "confirm": "Bekräfta",
@@ -300,6 +417,7 @@
   "confirmRecoveryKey": "Bekräfta återställningsnyckel",
   "confirmUpdatingkey": "Är du säker på att du vill uppdatera den hemliga nyckeln?",
   "confirmYourRecoveryKey": "Bekräfta din återställningsnyckel",
+  "congratulations": "Grattis!",
   "connectToDevice": "Anslut till enhet",
   "contactDetails": "Kontaktuppgifter",
   "contactDetailsHint": "Telefonnummer, e-post eller annan kontaktinformation",
@@ -316,6 +434,7 @@
   "@continueLabel": {
     "description": "Continue button label"
   },
+  "continueWithoutAccount": "Fortsätt utan konto",
   "convertToAlbum": "Konvertera till album",
   "copied": "Kopierat",
   "copiedNextToClipboard": "Kopierade nästa kod till urklipp",
@@ -328,6 +447,10 @@
   "copyLink": "Kopiera länk",
   "copypasteThisCodentoYourAuthenticatorApp": "Kopiera-klistra in den här koden\ntill din autentiseringsapp",
   "couldNotFreeUpSpace": "Kunde inte frigöra utrymme",
+  "couldNotLoadAlbums": "Kunde inte läsa in album",
+  "@couldNotLoadAlbums": {
+    "description": "Error when albums fail to load"
+  },
   "couldNotOpenFile": "Kunde inte oeppna objektet: {error}",
   "@couldNotOpenFile": {
     "description": "Error message when item cannot be opened",
@@ -347,10 +470,20 @@
   "@createAccount": {
     "description": "Create account button label"
   },
+  "createAlbum": "Skapa album",
   "createAlbumActionHint": "Långtryck för att välja foton och klicka på + för att skapa ett album",
   "createBackupNow": "Skapa säkerhetskopia nu",
   "createCollage": "Skapa collage",
   "createCollection": "Skapa samling",
+  "createdOn": "Skapad {date}",
+  "@createdOn": {
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "Apr 1, 2026"
+      }
+    }
+  },
   "createNewTag": "Skapa ny tagg",
   "createPublicLink": "Skapa offentlig länk",
   "createStream": "Skapa ström",
@@ -378,6 +511,7 @@
   },
   "customOrder": "Anpassad ordning",
   "darkTheme": "Mörkt",
+  "data": "Data",
   "day": "Dag",
   "dayToday": "Idag",
   "dayYesterday": "Igår",
@@ -396,6 +530,7 @@
   },
   "deleteAlbum": "Radera album",
   "deleteAlbumDialog": "Ta också bort foton (och videor) som finns i detta album från <bold>alla</bold> andra album som de är en del av?",
+  "deleteAlbumQuestion": "Radera det här albumet?",
   "deleteAlbumsDialogBody": "Detta innebär att alla tomma album raderas. Detta är användbart när du vill minska klutter i din albumlista.",
   "deleteAll": "Radera alla",
   "deleteCodeAuthMessage": "Autentisera för att radera kod",
@@ -415,15 +550,53 @@
   "@deleteCollectionFromEverywhere": {
     "description": "Checkbox label asking whether to delete collection items everywhere"
   },
+  "deleteComment": "Radera kommentar",
+  "@deleteComment": {
+    "description": "Delete comment button label"
+  },
+  "deleteCommentConfirmation": "Din kommentar \"{comment}\" kommer raderas permanent",
+  "@deleteCommentConfirmation": {
+    "description": "Confirmation message when deleting a comment",
+    "placeholders": {
+      "comment": {
+        "type": "String"
+      }
+    }
+  },
+  "deletedComment": "(raderad)",
+  "@deletedComment": {
+    "description": "Label for deleted comments"
+  },
+  "deletedFromEnte": "Radera från Ente",
   "deleteDuplicates": "Radera dubbletter",
   "deleteEmptyAlbums": "Ta bort tomma album",
   "deleteEmptyAlbumsWithQuestionMark": "Ta bort tomma album?",
+  "deleteEnteAccount": "Radera Ente-konto",
+  "@deleteEnteAccount": {
+    "description": "Final destructive button label for account deletion"
+  },
   "deleteFiles": "Ta bort filer",
+  "deleteFromBoth": "Radera från båda",
   "deleteFromDevice": "Radera från enhet",
+  "deleteFromDeviceQuestion": "Radera från enhet?",
   "deleteFromEnte": "Radera från ente",
   "deleteLink": "Ta bort laenk",
+  "deleteLinkQuestion": "Radera länk?",
   "deleteLocation": "Ta bort plats",
+  "deleteMultipleAlbumsQuestion": "Radera de här albumen?",
+  "deleteOnDeviceFiles": "Radera enhetsfiler",
   "deletePhotos": "Radera foton",
+  "deletePhotosWithSize": "Radera {count} foton ({size})",
+  "@deletePhotosWithSize": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
   "deleteProgress": "Raderar {currentlyDeleting} / {totalCount}",
   "@deleteProgress": {
     "placeholders": {
@@ -447,7 +620,9 @@
   },
   "deletingDash": "Tar bort - ",
   "deletingFile": "Tar bort objekt...",
+  "deletingFiles": "Raderar...",
   "deletingShareLink": "Tar bort laenk...",
+  "description": "Beskrivning",
   "deselectAll": "Avmarkera alla",
   "details": "Uppgifter",
   "developerSettings": "Utvecklarinställningar",
@@ -455,6 +630,7 @@
     "description": "Label for developer settings"
   },
   "developerSettingsWarning": "Är du säker på att du vill ändra på utvecklarinställningar?",
+  "deviceInfo": "Enhetsinfo",
   "deviceLock": "Enhetslås",
   "@deviceLock": {
     "description": "Device lock option title"
@@ -463,11 +639,9 @@
   "@deviceLockEnablePreSteps": {
     "description": "Instructions for enabling device lock"
   },
-  "deviceLockExplanation": "Inaktivera enhetens skärmlås när Ente är i förgrunden och  säkerhetskopiering pågår. Detta är normalt inte nödvändigt, men kan hjälpa stora uppladdningar och initial import av stora bibliotek slutföra snabbare.",
   "deviceNotFound": "Enhet hittades inte",
   "didYouKnow": "Visste du?",
   "digits": "Siffror",
-  "disableAutoLock": "Inaktivera automatisk låsning",
   "disableDownloadWarningBody": "Besökare kan fortfarande ta skärmdumpar eller spara en kopia av dina foton med hjälp av externa verktyg",
   "disableDownloadWarningTitle": "Vänligen notera:",
   "disableLinkMessage": "Detta kommer att ta bort den publika länken för att komma åt \"{albumName}\".",
@@ -477,7 +651,9 @@
     }
   },
   "disableTwofactor": "Inaktivera tvåfaktorsautentisering",
+  "disablingTwofactorAuthentication": "Inaktivera tvåfaktorsautentisering...",
   "discardChanges": "Kassera",
+  "discardEditsQuestion": "Kasta ändringar?",
   "discover": "Upptäck",
   "@discover": {
     "description": "The text to display for the discover section under which we show receipts, screenshots, sunsets, greenery, etc."
@@ -490,16 +666,19 @@
   "discover_identity": "Identitet",
   "discover_notes": "Anteckningar",
   "discover_pets": "Husdjur",
+  "discover_qr_codes": "QR-koder",
   "discover_receipts": "Kvitton",
   "discover_screenshots": "Skärmdumpar",
   "discover_sunset": "Solnedgång",
   "discover_visiting_cards": "Besökskort",
   "discover_wallpapers": "Bakgrundsbilder",
+  "dismiss": "Avfärda",
   "distanceInKMUnit": "km",
   "@distanceInKMUnit": {
     "description": "Unit for distance in km"
   },
   "documentsHint": "Dokument",
+  "dog": "Hund",
   "done": "Klar",
   "doNotSignOut": "Logga inte ut",
   "@doNotSignOut": {
@@ -513,6 +692,7 @@
   },
   "doubleTapToViewHiddenCode": "Du kan dubbeltrycka på en post för att visa koden",
   "download": "Ladda ner",
+  "downloadApplicationUpdate": "Ladda ner uppdatering",
   "downloadFailed": "Nedladdning misslyckades",
   "downloading": "Laddar ner...",
   "downloadingProgress": "Laddar ner... {percentage}%",
@@ -526,6 +706,7 @@
     }
   },
   "downloadUpdate": "Ladda ner",
+  "draw": "Rita",
   "dropSupportEmail": "Vänligen skicka ett e-postmeddelande till {supportEmail} från din registrerade e-postadress",
   "@dropSupportEmail": {
     "placeholders": {
@@ -585,6 +766,7 @@
   "@email": {
     "description": "Email field label"
   },
+  "emailAddress": "E-postadress",
   "emailAlreadyRegistered": "E-postadress redan registrerad.",
   "@emailAlreadyRegistered": {
     "description": "Error message when email is already registered"
@@ -612,12 +794,12 @@
   },
   "emergencyContact": "Noedkontakt",
   "empty": "Tom",
-  "emptyTrash": "Toem papperskorgen",
-  "emptyTrashConfirmation": "Aer du saeker paa att du vill permanent ta bort alla objekt i papperskorgen? Denna aatgaerd kan inte aangras.",
+  "emptyTrash": "Töm papperskorgen",
+  "emptyTrashConfirmation": "Är du säker på att du vill permanent radera alla objekt i papperskorgen? Den här åtgärden kan inte ångras.",
   "emptyTrashQuestion": "Töm papperskorgen?",
   "enable": "Aktivera",
   "enableAutomaticBackups": "Automatisk säkerhetskopiering",
-  "enableBackupsIosInstruction": "För att aktivera säkerhetskopior på iOS, välj en mapp i Filer (till exempel \"On My iPhone\").",
+  "enableBackupsIosInstruction": "För att aktivera säkerhetskopior på iOS, välj en mapp i Filer (till exempel \"På min iPhone\").",
   "enableComment": "Kommentarer och reaktioner",
   "enabled": "Aktiverad",
   "enableMaps": "Aktivera kartor",
@@ -631,7 +813,22 @@
   "@endpointUpdatedMessage": {
     "description": "Success message when endpoint is updated"
   },
+  "ente": "Ente",
+  "enteAuth": "Ente Auth",
+  "@enteAuth": {
+    "description": "Product name"
+  },
+  "enteLocker": "Ente Locker",
+  "@enteLocker": {
+    "description": "Product name"
+  },
+  "entePhotos": "Ente Photos",
+  "@entePhotos": {
+    "description": "Product name"
+  },
   "enterAlbumName": "Ange albumnamn",
+  "enterAnEmailAddress": "Ange en e-postadress",
+  "enterAValidEmailAddress": "Ange en giltig e-postadress",
   "enterCode": "Ange kod",
   "enterCodeDescription": "Ange koden som din vän har angett för att få gratis lagring för er båda",
   "enterCodeHint": "Ange den 6-siffriga koden från din autentiseringsapp",
@@ -639,6 +836,7 @@
     "description": "Hint for entering 2FA code"
   },
   "enterCollectionName": "Ange samlingsnamn",
+  "enterDateOfBirthHint": "Ange födelsedatum",
   "enterDetailsManually": "Ange uppgifter manuellt",
   "enterEmail": "Ange e-post",
   "enterFileName": "Ange filnamn",
@@ -670,7 +868,12 @@
   },
   "enterReferralCode": "Ange hänvisningskod",
   "enterThe6digitCodeFromnyourAuthenticatorApp": "Ange den 6-siffriga koden från din autentiseringsapp",
+  "enterThePasswordFor": "Ange lösenordet för",
+  "@enterThePasswordFor": {
+    "description": "Text shown before email on login password verification page"
+  },
   "enterValidEmail": "Ange en giltig e-postadress.",
+  "enterValidEmailDetailed": "Den e-postadressen verkar inte vara giltig. Vänligen ange en giltig e-postadress",
   "enterYourNewEmailAddress": "Ange din nya e-postadress",
   "enterYourPassword": "Ange ditt lösenord",
   "enterYourPasswordHint": "Ange ditt lösenord",
@@ -711,9 +914,22 @@
   "failedToDecrypt2FASExport": "Misslyckades med att dekryptera 2FAS export",
   "failedToDecryptAegisVault": "Misslyckades att dekryptera aegis valvet",
   "failedToDecryptAndOTPBackup": "Misslyckades att dekryptera andOTP-säkerhetskopia",
+  "failedToDeleteComment": "Kunde inte radera kommentaren",
+  "@failedToDeleteComment": {
+    "description": "Toast when comment deletion fails"
+  },
   "failedToDownloadOrDecrypt": "Kunde inte ladda ner objektet",
   "failedToDownloadVideo": "Kunde inte ladda ner video",
   "failedToFetchReferralDetails": "Det gick inte att hämta hänvisningsdetaljer. Försök igen senare.",
+  "failedToInvite": "Kunde inte bjuda in {email}",
+  "@failedToInvite": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "someone@example.com"
+      }
+    }
+  },
   "failedToLoadAlbums": "Det gick inte att läsa in album",
   "failedToLoadCollections": "Kunde inte ladda samlingar: {error}",
   "@failedToLoadCollections": {
@@ -736,6 +952,7 @@
       }
     }
   },
+  "family": "Familj",
   "familyMoments": "Familjetid",
   "faqs": "Vanliga frågor",
   "favorite": "Favorit",
@@ -761,6 +978,10 @@
   "fileMarkedAsImportant": "Objektet markerades som viktigt",
   "fileNotUploadedYet": "Filen har inte laddats upp ännu",
   "fileRemovedFromImportant": "Objektet togs bort fraan viktigt",
+  "files": "Filer",
+  "@files": {
+    "description": "Section header for file-related search results"
+  },
   "filesAddedByYouWillBeRemovedFromTheCollection": "Objekt som lagts till av dig kommer att tas bort fraan samlingen",
   "fileSavedToGallery": "Fil sparad i galleri",
   "filesDeleted": "Filer borttagna",
@@ -775,6 +996,7 @@
     "description": "Subtitle to indicate that the user can find people quickly by name"
   },
   "focusOnSearchBar": "Fokusera på sök vid uppstart av app",
+  "font": "Teckensnitt",
   "forestTrails": "Skogspromenader",
   "forgotPassword": "Glömt lösenord",
   "@forgotPassword": {
@@ -806,8 +1028,22 @@
   "gettingReady": "Förbered dig",
   "giveUsAStarOnGithub": "Ge oss en stjärna på GitHub",
   "googlePlayId": "Google Play ID",
+  "goToUrl": "Gå till {url}",
+  "@goToUrl": {
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "legacy.ente.com"
+      }
+    }
+  },
   "greenery": "Det gröna livet",
+  "grid": "Rutnät",
   "groupBy": "Gruppera efter",
+  "groupByDay": "Dag",
+  "groupByMonth": "Månad",
+  "groupByWeek": "Vecka",
+  "groupByYear": "År",
   "guestView": "Gästvy",
   "happyBirthday": "Grattis på födelsedagen! 🥳",
   "hearUsWhereOptionalTitle": "Hur hörde du talas om Ente? (valfritt)",
@@ -841,6 +1077,7 @@
   "ignore": "Ignorera",
   "ignored": "ignorerad",
   "ignorePerson": "Ignorera person",
+  "imageEditorSharpness": "Skärpa",
   "imageNotAnalyzed": "Bild inte analyserad",
   "immediately": "Omedelbart",
   "@immediately": {
@@ -896,6 +1133,7 @@
   },
   "incorrectRecoveryKeyBody": "Återställningsnyckeln du angav är felaktig",
   "incorrectRecoveryKeyTitle": "Felaktig återställningsnyckel",
+  "info": "Info",
   "informationDescription": "Spara och dela information med naera och kaera.",
   "initialBackupCreated": "Första säkerhetskopia skapad!",
   "insecureDevice": "Osäker enhet",
@@ -946,6 +1184,7 @@
       }
     }
   },
+  "itemsStored": "Objekt lagrade",
   "itemsWillBeRemovedFromAlbum": "Valda objekt kommer att tas bort från detta album",
   "itLooksLikeSomethingWentWrongPleaseRetryAfterSome": "Det ser ut som om något gick fel. Försök igen efter en stund. Om felet kvarstår, vänligen kontakta vår support.",
   "@itLooksLikeSomethingWentWrongPleaseRetryAfterSome": {
@@ -970,6 +1209,51 @@
   "left": "Vänster",
   "legacy": "Arv",
   "lightTheme": "Ljust",
+  "like": "Gilla",
+  "likeAll": "Gilla alla",
+  "@likeAll": {
+    "description": "Button to like in all shared albums"
+  },
+  "likedAComment": "gillade en kommentar",
+  "@likedAComment": {
+    "description": "Social action text shown after a person's name, for example 'John liked a comment'. Make sure the translation reads naturally with a name before it, and do not capitalize the first letter."
+  },
+  "likedAPhoto": "gillade ett foto",
+  "@likedAPhoto": {
+    "description": "Social action text shown after a person's name, for example 'John liked a photo'. Make sure the translation reads naturally with a name before it, and do not capitalize the first letter."
+  },
+  "likedAReply": "gillade ett svar",
+  "@likedAReply": {
+    "description": "Social action text shown after a person's name, for example 'John liked a reply'. Make sure the translation reads naturally with a name before it, and do not capitalize the first letter."
+  },
+  "likedAVideo": "gillade en video",
+  "@likedAVideo": {
+    "description": "Social action text shown after a person's name, for example 'John liked a video'. Make sure the translation reads naturally with a name before it, and do not capitalize the first letter."
+  },
+  "likedYourComment": "gillade din kommentar",
+  "@likedYourComment": {
+    "description": "Social action text shown after a person's name, for example 'John liked your comment'. Make sure the translation reads naturally with a name before it, and do not capitalize the first letter."
+  },
+  "likedYourPhoto": "gillade ditt foto",
+  "@likedYourPhoto": {
+    "description": "Social notification action text shown after a person's name, for example 'John liked your photo'. Make sure the translation reads naturally with a name before it, and do not capitalize the first letter."
+  },
+  "likedYourReply": "gillade ditt svar",
+  "@likedYourReply": {
+    "description": "Social action text shown after a person's name, for example 'John liked your reply'. Make sure the translation reads naturally with a name before it, and do not capitalize the first letter."
+  },
+  "likedYourVideo": "gillade din video",
+  "@likedYourVideo": {
+    "description": "Social notification action text shown after a person's name, for example 'John liked your video'. Make sure the translation reads naturally with a name before it, and do not capitalize the first letter."
+  },
+  "librarySharingBannerDescription": "Dela alla dina album",
+  "librarySharingDisable": "Inaktivera",
+  "librarySharingRole": "Roll",
+  "librarySharingRoles": "Roller",
+  "librarySharingShareAlbums": "Dela album",
+  "librarySharingShareWith": "Dela med",
+  "librarySharingSharingWith": "Delar med",
+  "librarySharingStopSharing": "Sluta dela",
   "linkCopiedToClipboard": "Länk kopierad till urklipp",
   "linkDeviceLimit": "Enhetsgräns",
   "linkEnabled": "Aktiverat",
@@ -984,6 +1268,7 @@
   "linkHasExpired": "Länk har upphört att gälla",
   "linkLabel": "Länk",
   "linkNeverExpires": "Aldrig",
+  "links": "Länkar",
   "livePhotos": "Livefoton",
   "loadingExifData": "Laddar EXIF-data...",
   "loadingGallery": "Laddar galleri...",
@@ -1013,16 +1298,23 @@
   "@loginSessionExpired": {
     "description": "Login session expired title"
   },
-  "loginSessionExpiredDetails": "Din session har upphört. Logga in igen.",
+  "loginSessionExpiredDetails": "Din session har gått ut. Vänligen logga in igen.",
   "@loginSessionExpiredDetails": {
     "description": "Login session expired details"
   },
+  "loginTerms": "Genom att klicka på logga in samtycker jag till <u-terms>användarvillkoren</u-terms> och <u-policy>integritetspolicyn</u-policy>",
+  "@loginTerms": {
+    "description": "Terms agreement text for login"
+  },
+  "loginToEnte": "Logga in på Ente",
+  "loginToExistingAccount": "Logga in på ett befintligt konto",
   "loginWithAuthAccount": "Logga in med ditt Auth-konto",
   "loginWithTOTP": "Logga in med TOTP",
   "@loginWithTOTP": {
     "description": "Login with TOTP button label"
   },
   "logout": "Logga ut",
+  "logs": "Loggar",
   "logsDialogBodyLocker": "Detta skickar loggar foer att hjaelpa oss felsoeka ditt problem.",
   "@logsDialogBodyLocker": {
     "description": "Dialog body text for sending logs in Locker app (without file name warning)"
@@ -1047,7 +1339,18 @@
   },
   "maps": "Kartor",
   "markingAsImportant": "Markerar som viktig...",
+  "members": "Medlemmar",
+  "memberStorageUsed": "{amount} använt",
+  "@memberStorageUsed": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "20 GB"
+      }
+    }
+  },
   "memories": "Minnen",
+  "memoriesWidgetDesc": "Markera typen av minnen du vill ska synas på startskärmen.",
   "memoryCount": "{count, plural, =0{inga minnen} one{{formattedCount} minne} other{{formattedCount} minnen}}",
   "@memoryCount": {
     "description": "The text to display the number of memories",
@@ -1082,7 +1385,16 @@
     "type": "text"
   },
   "moon": "I månskenet",
+  "more": "Mer",
   "moreDetails": "Mer detaljer",
+  "moreFrom": "Mer från",
+  "@moreFrom": {
+    "description": "Heading shown above links to other Ente apps"
+  },
+  "moreOptions": "Fler alternativ",
+  "@moreOptions": {
+    "description": "Button label for showing additional delete options."
+  },
   "mostFrequentlyUsed": "Ofta använd",
   "mostRecent": "Senaste",
   "mostRecentlyUsed": "Senast använd",
@@ -1100,6 +1412,15 @@
   "moveToHiddenAlbum": "Flytta till dolt album",
   "movingFilesToAlbum": "Flyttar filer till album...",
   "name": "Namn",
+  "nDays": "{count} dagar",
+  "@nDays": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "7"
+      }
+    }
+  },
   "networkConnectionRefusedErr": "Det gick inte att ansluta till Ente, försök igen om en stund. Om felet kvarstår, vänligen kontakta support.",
   "@networkConnectionRefusedErr": {
     "description": "Error message shown when the app cannot connect to Ente due to connection refused"
@@ -1119,6 +1440,15 @@
     "description": "Next button label"
   },
   "nextTotpTitle": "nästa",
+  "nHours": "{count} timmar",
+  "@nHours": {
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
   "nightLights": "Neonnätter",
   "no": "Nej",
   "noChangesWereMade": "Inga aendringar gjordes",
@@ -1204,6 +1534,11 @@
   "ocrModelsPrepareFailed": "Kunde inte förbereda OCR-modeller",
   "ocrNoTextDetected": "Ingen text upptäckt",
   "offlineModeWarning": "Du har valt att fortsätta utan säkerhetskopior. Vänligen ta manuella säkerhetskopior för att se till att dina koder är säkra.",
+  "onDevice": "Enhet",
+  "@onDevice": {
+    "description": "The text displayed above folders/albums stored on device",
+    "type": "text"
+  },
   "onlyFamilyAdminCanChangeCode": "Kontakta {familyAdminEmail} för att ändra din kod.",
   "@onlyFamilyAdminCanChangeCode": {
     "placeholders": {
@@ -1217,12 +1552,19 @@
   "@oops": {
     "description": "Oops error title"
   },
+  "oopsCouldNotSaveEdits": "Oj då, kunde inte spara ändringar",
   "oopsSomethingWentWrong": "Oj, något gick fel",
   "openAlbumInBrowser": "Öppna album i webbläsare",
   "openFile": "Öppna fil",
+  "openLink": "Öppna länk",
+  "openSettings": "Öppna inställningar",
   "optionalAsShortAsYouLike": "Valfritt, så kort som du vill...",
+  "organization": "Organisation",
   "orPickAnExistingOne": "Eller välj en befintlig",
   "otherDetectedFaces": "Andra upptäckta ansikten",
+  "pair": "Parkoppla",
+  "pairUsingCode": "Parkoppla med en kod",
+  "panorama": "Panorama",
   "partyWithThem": "Party med {name}",
   "@partyWithThem": {
     "placeholders": {
@@ -1250,6 +1592,8 @@
   "passwordForDecryptingExport": "Lösenord för att dekryptera export",
   "passwordHint": "Lösenord",
   "passwordLock": "Lösenordskydd",
+  "passwordsDontMatch": "Lösenord matchar inte",
+  "passwordsMatch": "Lösenord matchar",
   "passwordStrength": "Lösenordsstyrka: {passwordStrengthValue}",
   "@passwordStrength": {
     "description": "Text to indicate the password strength",
@@ -1268,6 +1612,7 @@
     "description": "Warning about password storage"
   },
   "pastYearsMemories": "Tidigare års minnen",
+  "pay": "Betala",
   "paymentDetails": "Betalningsdetaljer",
   "paymentFailed": "Betalning misslyckades",
   "paymentFailedTalkToProvider": "Prata med {providerName} support om du debiterades",
@@ -1281,12 +1626,15 @@
       }
     }
   },
+  "pending": "Väntar",
   "pendingSync": "Väntande synkronisering",
   "pendingSyncs": "Varning",
   "pendingSyncsWarningBody": "En del av dina koder har inte säkerhetskopierats.\n\nSe till att du har en säkerhetskopia för dessa koder innan du loggar ut.",
   "people": "Människor",
+  "peopleWidgetDesc": "Markera de personer du vill ska synas på startskärmen.",
   "period": "Tidsperiod",
   "permanentlyDelete": "Radera permanent",
+  "permDeleteWarning": "Alla objekt i papperskorgen kommer permanent raderas\n\nDen här åtgärden kan inte ångras",
   "personalNote": "Anteckning",
   "personalNoteDescription": "Skriv ner tankar och instruktioner.",
   "personIsAge": "{name} är {age}!",
@@ -1300,6 +1648,7 @@
   "photos": "Foton",
   "physicalRecords": "Sak",
   "physicalRecordsDescription": "Spara platser foer fysiska foeremaal.",
+  "pin": "Fäst",
   "pinLock": "Pinkodslås",
   "@pinLock": {
     "description": "PIN lock option title"
@@ -1321,6 +1670,7 @@
       }
     }
   },
+  "pinPerson": "Fäst person",
   "pinText": "Fäst",
   "plainHTML": "Ren HTML",
   "playfulKids": "Lekfulla barn",
@@ -1332,18 +1682,24 @@
   "@pleaseCheckYourInternetConnectionAndTryAgain": {
     "description": "Message asking user to check internet connection"
   },
+  "pleaseContactSupportIfTheProblemPersists": "Vänligen kontakta support om problemet kvarstår",
   "pleaseEmailUsAt": "Skicka e-post till oss på {toEmail}",
   "@pleaseEmailUsAt": {
     "placeholders": {
       "toEmail": {}
     }
   },
-  "pleaseLoginAgain": "Logga in igen",
+  "pleaseEnterADescription": "Vänligen ange en beskrivning",
+  "pleaseLoginAgain": "Vänligen logga in igen",
   "pleaseTryAgain": "Försök igen",
   "@pleaseTryAgain": {
     "description": "Message asking user to try again"
   },
   "pleaseVerifyDetails": "Kontrollera dina detaljer och försök igen",
+  "pleaseWait": "Vänligen vänta...",
+  "@pleaseWait": {
+    "description": "Please wait message"
+  },
   "pleaseWaitDeletingAlbum": "Vänta, tar bort album",
   "pleaseWaitThisWillTakeAWhile": "Vänligen vänta, detta kommer att ta ett tag.",
   "preparingLogs": "Förbereder loggar...",
@@ -1365,6 +1721,12 @@
   "queued": "Köad",
   "radius": "Radie",
   "rateUs": "Betygsätt oss",
+  "rateUsOnStore": "Betygsätt oss på {storeName}",
+  "@rateUsOnStore": {
+    "placeholders": {
+      "storeName": {}
+    }
+  },
   "rawCodeData": "Rå koddata",
   "recordLocation": "Plats",
   "recordLocationHint": "Var foervaras detta foeremaal?",
@@ -1400,6 +1762,7 @@
   "recoveryKeyVerified": "Återställningsnyckel verifierad",
   "recoveryKeyVerifyReason": "Din återställningsnyckel är det enda sättet att återställa dina foton om du glömmer ditt lösenord. Du hittar din återställningsnyckel i Inställningar > Säkerhet.\n\nAnge din återställningsnyckel här för att verifiera att du har sparat den ordentligt.",
   "recoverySuccessful": "Återställning lyckades!",
+  "recoveryWaitTimeChangeWarning": "Att ändra det här kommer att avbryta alla pågående försök.",
   "recreatePasswordBody": "Denna enhet är inte tillräckligt kraftfull för att verifiera ditt lösenord, men vi kan återskapa det på ett sätt som fungerar med alla enheter.\n\nLogga in med din återställningsnyckel och återskapa ditt lösenord (du kan använda samma igen om du vill).",
   "@recreatePasswordBody": {
     "description": "Body text for recreate password dialog"
@@ -1439,10 +1802,16 @@
       "userEmail": {}
     }
   },
+  "removeContact": "Ta bort kontakt",
+  "@removeContact": {
+    "description": "Button label to remove a trusted contact"
+  },
+  "removeContactPhoto": "Ta bort kontaktbild",
   "removeFromAlbum": "Ta bort från album",
   "removeFromAlbumTitle": "Ta bort från album?",
   "removeFromFavorite": "Ta bort från favoriter",
   "removeLink": "Radera länk",
+  "removeMemberConfirmTitle": "Ta bort medlem?",
   "removeParticipant": "Ta bort användaren",
   "@removeParticipant": {
     "description": "menuSectionTitle for removing a participant"
@@ -1464,10 +1833,28 @@
     }
   },
   "renewSubscription": "Förnya prenumeration",
+  "reply": "Svara",
+  "@reply": {
+    "description": "Reply action button label"
+  },
+  "replyingTo": "Svarar {name}",
+  "@replyingTo": {
+    "description": "Label when replying to someone's comment",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "replyingToYou": "Svarar dig",
+  "@replyingToYou": {
+    "description": "Label when replying to own comment"
+  },
   "reportABug": "Rapportera en bugg",
   "@reportABug": {
     "description": "Label for reporting a bug"
   },
+  "reportAnIssue": "Anmäl ett problem",
   "reset": "Återställ",
   "resetIgnoredFiles": "Återställ ignorerade filer",
   "resetPasswordTitle": "Återställ lösenord",
@@ -1486,8 +1873,22 @@
   "restoreToAlbum": "Återställ till album",
   "restoringFiles": "Återställer filer...",
   "retry": "Försök igen",
+  "revokeInviteConfirmBody": "Inbjudan till {email} kommer att avbrytas.",
+  "@revokeInviteConfirmBody": {
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "member@example.com"
+      }
+    }
+  },
   "right": "Höger",
   "ritualAlbumSelectionPlaceholder": "Välj album",
+  "ritualChooseAlbumLabel": "Välj ett album",
+  "ritualEmojiUseAction": "Använd",
+  "ritualNoAlbumsYet": "Inga album än",
+  "ritualNoPhotosYet": "Inga foton än",
+  "ritualNotificationMessage": "Ta ett foto nu",
   "ritualSelectAlbumTitle": "Välj album",
   "rotate": "Rotera",
   "sameperson": "Samma person?",
@@ -1496,12 +1897,13 @@
     "description": "Label for save button"
   },
   "saveAsAnotherPerson": "Spara som annan person",
+  "saveChanges": "Spara ändringar",
   "saveChangesBeforeLeavingQuestion": "Spara ändringar innan du lämnar?",
   "saveCode": "Spara kod",
   "saveCollage": "Spara collage",
+  "saveContact": "Spara kontakt",
   "saveCopy": "Spara kopia",
-  "saveDocumentDescription": "Ladda upp viktiga dokument.",
-  "saveDocumentTitle": "Dokument",
+  "saveFileTitle": "Fil",
   "saveKey": "Spara nyckel",
   "@saveKey": {
     "description": "Save key button label"
@@ -1519,14 +1921,22 @@
   "saveYourRecoveryKeyIfYouHaventAlready": "Spara din återställningsnyckel om du inte redan har gjort det",
   "saving": "Sparar...",
   "savingEdits": "Sparar ändringar...",
+  "savingOffline": "Sparar offline...",
   "scan": "Skanna",
   "scanACode": "Skanna kod",
   "scanAQrCode": "Skanna en QR-kod",
   "scanCode": "Skanna kod",
+  "scanDocumentTitle": "Dokument",
+  "scanFilenamePrefix": "Skanna",
+  "@scanFilenamePrefix": {
+    "description": "Prefix of the default filename for a scanned document PDF, e.g. 'Scan 13 Aug 2026, 14.30.pdf'"
+  },
   "scanThisBarcodeWithnyourAuthenticatorApp": "Skanna denna streckkod med\ndin autentiseringsapp",
   "scheduleShare": "Schemalaegg delning",
   "search": "Sök",
+  "searchAlbums": "Sök album",
   "searchAlbumsEmptySection": "Album",
+  "searchAndDiscovery": "Sök och upptäck",
   "searchByAlbumNameHint": "Albumnamn",
   "searchEmptyDescription": "Foersoek att soeka efter naagot annat.",
   "searchEmptyTitle": "Inga traeffar hittades",
@@ -1555,10 +1965,24 @@
       }
     }
   },
+  "searchResultFileName": "Filnamn",
+  "@searchResultFileName": {
+    "description": "Search result subtitle label for file name matches"
+  },
+  "searchResultPerson": "Person",
+  "@searchResultPerson": {
+    "description": "Search result subtitle label for person results"
+  },
+  "searchResultType": "Typ",
+  "@searchResultType": {
+    "description": "Search result subtitle label for file type matches"
+  },
+  "searchSettings": "Sök inställningar",
   "secret": "Säkerhetsnyckel",
   "secretCanNotBeEmpty": "Secret kan inte vara tomt",
   "security": "Säkerhet",
   "seeAllCollections": "Se alla samlingar",
+  "selectAll": "Markera alla",
   "selectAllShort": "Alla",
   "@selectAllShort": {
     "description": "Text that appears in bottom right when you start to select multiple photos. When clicked, it selects all photos."
@@ -1568,6 +1992,12 @@
   "selectBackupFolder": "Välj en mapp för säkerhetskopiering",
   "selectDate": "Välj datum",
   "selected": "vald",
+  "selectedAlbums": "{count} markerade",
+  "@selectedAlbums": {
+    "placeholders": {
+      "count": {}
+    }
+  },
   "selectedCount": "{count, plural, one{{count} vald} other{{count} valda}}",
   "@selectedCount": {
     "description": "Number of items selected",
@@ -1578,6 +2008,8 @@
       }
     }
   },
+  "selectedFilesAreNotOnEnte": "Markerade filer är inte på Ente",
+  "selectedItemsWillBeRemovedFromThisPerson": "Markerade objekt kommer tas bort från den här personen, men raderas inte från ditt bibliotek.",
   "selectedPhotos": "{count} markerade",
   "@selectedPhotos": {
     "description": "Display the number of selected photos",
@@ -1607,8 +2039,10 @@
   "selectExportFormat": "Välj exportformat",
   "selectFile": "Välj fil",
   "selectFolder": "Välj mapp",
+  "selectFolders": "Markera mappar",
   "selectFoldersForBackup": "Välj mappar för säkerhetskopiering",
   "selectFolderToContinue": "Välj en mapp för att fortsätta",
+  "selectItemsToAdd": "Markera objekt att lägga till",
   "selectLanguage": "Välj språk",
   "selectMailApp": "Välj e-postapp",
   "selectMorePhotos": "Välj fler foton",
@@ -1633,6 +2067,11 @@
     "description": "Error message when session has expired"
   },
   "setAPassword": "Ange ett lösenord",
+  "setAs": "Sätt som",
+  "setAsMyDefaultChoice": "Ställ in som mitt standard val",
+  "@setAsMyDefaultChoice": {
+    "description": "Checkbox label for saving the selected delete action as the default choice."
+  },
   "setBackupFolder": "Ange mapp för säkerhetskopiering",
   "setBackupPassword": "Ange lösenord för säkerhetskopia",
   "setNewPassword": "Ställ in nytt lösenord",
@@ -1643,17 +2082,41 @@
   "@setNewPin": {
     "description": "Set new PIN title"
   },
+  "setPasswordTitle": "Ställ in lösenord",
+  "@setPasswordTitle": {
+    "description": "Set password title"
+  },
   "settings": "Inställningar",
   "setupComplete": "Konfiguration slutförd",
   "setupFirstAccount": "Konfigurera ditt första\nkonto",
+  "setupLegacyDescription": "Välj 3 personer du litar på. 2 av dem kan tillsammans låsa upp din information – aldrig en ensam.",
   "share": "Dela",
   "shareALink": "Dela en länk",
+  "shareAnAlbum": "Dela ett album",
   "shareCodeEarnStorage": "Dela din kod, tjäna lagringsutrymme.",
   "shareCodes": "Dela koder",
   "shareCodesDuration": "Välj den tidsperiod under vilken du vill dela koder.",
+  "shareCollection": "Dela samling",
+  "shared": "Delad",
   "sharedAlbumSectionDescription": "Skapa delade och samarbetande album med andra Ente användare, inklusive användare med gratisnivån.",
+  "sharedAlbumsLabel": "Delad",
+  "@sharedAlbumsLabel": {
+    "description": "Albums tab label for albums shared by you"
+  },
+  "sharedAlbumWithYou": "delade {albumName} med dig",
+  "@sharedAlbumWithYou": {
+    "description": "Social notification action text shown after a person's name, for example 'John shared Recents with you'. Make sure the translation reads naturally with a name before it, and do not capitalize the first letter.",
+    "placeholders": {
+      "albumName": {
+        "type": "String"
+      }
+    }
+  },
+  "sharedPhotoNotifications": "Nya delade foton och album",
   "sharedWith": "Delad med",
+  "shareKey": "Dela nyckel",
   "shareLink": "Dela länk",
+  "shareMemory": "Dela minne",
   "shareThisLink": "Denna laenk ger alla som tar emot den aatkomst till ditt objekt. Du kan ta bort aatkomsten naer som helst genom att radera laenken.",
   "shareWithNonenteUsers": "Dela med icke-Ente användare",
   "sharing": "Delar...",
@@ -1709,6 +2172,7 @@
   "@somethingWentWrongPleaseTryAgain": {
     "description": "Generic error message"
   },
+  "sorry": "Förlåt",
   "sorryCouldNotAddToFavorites": "Tyvärr, kunde inte lägga till i favoriterna!",
   "sorryCouldNotRemoveFromFavorites": "Tyvärr kunde inte ta bort från favoriter!",
   "sorryTheCodeYouveEnteredIsIncorrect": "Tyvärr, den kod som du har angett är felaktig",
@@ -1717,11 +2181,14 @@
   },
   "sort": "Sortera",
   "sortAlbumsBy": "Sortera efter",
+  "sortAToZ": "A–Z",
   "sortNewestFirst": "Nyast först",
   "sortOldestFirst": "Äldst först",
+  "sortZToA": "Z–A",
   "stargazing": "Under stjärnorna",
   "startBackup": "Starta säkerhetskopiering",
   "startRecovery": "Starta återställning",
+  "status": "Status",
   "storage": "Lagring",
   "storageBreakupFamily": "Familj",
   "storageBreakupYou": "Du",
@@ -1729,7 +2196,25 @@
     "description": "Label to indicate how much storage you are using when you are part of a family plan"
   },
   "storageLimitExceeded": "Lagringsgräns överskriden",
+  "storageUsedOfTotal": "{used} av {total} använt",
+  "@storageUsedOfTotal": {
+    "placeholders": {
+      "total": {
+        "type": "String",
+        "example": "200 GB"
+      },
+      "used": {
+        "type": "String",
+        "example": "67 GB"
+      }
+    }
+  },
   "streamDetails": "Strömdetaljer",
+  "strongPassword": "Starkt lösenord",
+  "strongStrength": "Starkt",
+  "@strongStrength": {
+    "description": "Strong password strength label"
+  },
   "submit": "Skicka",
   "subscribe": "Prenumerera",
   "subscribeToChangeLinkSetting": "Du behöver ett betalt abonnemang för att ändra denna länkinställning.",
@@ -1746,6 +2231,7 @@
   "successfullyArchived": "Arkivering klar",
   "successfullyUnarchived": "Arkivering ångrad",
   "sunrise": "På horisonten",
+  "support": "Support",
   "supportEnte": "Stöd <bold-green>ente</bold-green>",
   "syncing": "Synkar...",
   "syncProgress": "{completed}/{total} minnen bevarade",
@@ -1794,6 +2280,14 @@
   "@thisDevice": {
     "description": "Label for current device"
   },
+  "thisEmailIsAlreadyInUse": "Den här e-postadressen används redan",
+  "@thisEmailIsAlreadyInUse": {
+    "description": "Error message when email is already in use"
+  },
+  "thisHelpsUsImproveEnte": "Det här hjälper oss förbättra Ente",
+  "@thisHelpsUsImproveEnte": {
+    "description": "Subtitle under account deletion reason prompt"
+  },
   "thisImageHasNoExifData": "Den här bilden har ingen exif-information",
   "thisIsMeExclamation": "Det här är jag!",
   "thisIsPersonVerificationId": "Detta är {email}s verifierings-ID",
@@ -1825,7 +2319,7 @@
   },
   "totalSize": "Total storlek",
   "trash": "Papperskorg",
-  "trashClearedSuccessfully": "Papperskorgen toemdes",
+  "trashClearedSuccessfully": "Papperskorgen tömdes",
   "trashCode": "Ta bort kod?",
   "trashCodeMessage": "Är du säker på att du vill ta bort koden för {account}?",
   "@trashCodeMessage": {
@@ -1833,8 +2327,12 @@
       "account": {}
     }
   },
-  "trashIsEmpty": "Papperskorgen aer tom",
+  "trashIsEmpty": "Papperskorgen är tom",
   "trustedContacts": "Betrodda kontakter",
+  "trustedContactStatusAccepted": "Accepterad",
+  "@trustedContactStatusAccepted": {
+    "description": "Short status label shown for an accepted trusted contact"
+  },
   "tryAgain": "Försök igen",
   "@tryAgain": {
     "description": "Try again button label"
@@ -1879,6 +2377,12 @@
   "untitled": "Namnloes",
   "updateAvailable": "Uppdatering tillgänglig",
   "updateBackupPassword": "Uppdatera lösenord för säkerhetskopiering",
+  "updated": "Uppdaterad",
+  "updateSettings": "Uppdatera inställningar",
+  "updateTime": "Uppdatera tid",
+  "@updateTime": {
+    "description": "Button label to update the recovery time for a trusted contact"
+  },
   "updatingFolderSelection": "Uppdaterar mappval...",
   "upgrade": "Uppgradera",
   "uploadedFilesProgress": "Laddade upp {completed}/{total} objekt...",
@@ -1936,6 +2440,7 @@
   "@uploadStorageLimitErrorTitle": {
     "description": "Title shown when uploads fail due to running out of storage"
   },
+  "usageFamily": "Familj",
   "useAsCover": "Använd som omslag",
   "usedSpace": "Använt utrymme",
   "useOffline": "Använd utan säkerhetskopior",
@@ -1951,6 +2456,14 @@
     "placeholders": {
       "endDate": {}
     }
+  },
+  "verify": "Verifiera",
+  "@verify": {
+    "description": "Verify button label"
+  },
+  "verifyEmail": "Verifiera e-postadress",
+  "@verifyEmail": {
+    "description": "Verify email title"
   },
   "verifyIDLabel": "Verifiera",
   "verifying": "Verifierar...",
@@ -1988,6 +2501,10 @@
   },
   "waitingForWifi": "Väntar på WiFi...",
   "warning": "Varning",
+  "weakStrength": "Svagt",
+  "@weakStrength": {
+    "description": "Weak password strength label"
+  },
   "whatsNew": "Nyheter",
   "wildlife": "In i vildmarken",
   "yearly": "Årsvis",
@@ -2005,6 +2522,26 @@
   "yesCancel": "Ja, avbryt",
   "yesConvertToViewer": "Ja, konvertera till bildvy",
   "yesDelete": "Ja, radera",
+  "yesDeleteCollections": "Ja, radera {count, plural, one{samling} other{samlingar}}",
+  "@yesDeleteCollections": {
+    "description": "Button label for confirming deletion of one or more collections",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "yesDeleteFiles": "Ja, radera {count, plural, one{objekt} other{objekt}}",
+  "@yesDeleteFiles": {
+    "description": "Button label for confirming deletion of one or more items",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
   "yesDiscardChanges": "Ja, avfärda ändringarna",
   "yesIgnore": "Ja, ignorera",
   "yesLogout": "Ja, logga ut",
@@ -2042,12 +2579,31 @@
   "yourPurchaseWasSuccessful": "Ditt köp lyckades",
   "yourSubscriptionHasExpired": "Ditt abonnemang har gått ut",
   "yourSubscriptionWasUpdatedSuccessfully": "Din prenumeration har uppdaterats",
-  "yourTrashIsEmpty": "Din papperskorg aer tom",
+  "yourTrashIsEmpty": "Din papperskorg är tom",
   "yourVerificationCodeHasExpired": "Din verifieringskod har upphört att gälla",
   "@yourVerificationCodeHasExpired": {
     "description": "Error message when verification code has expired"
   },
   "youveNoDuplicateCodesThatCanBeCleared": "Du har inga dubbla koder som kan rensas",
   "youveNoDuplicateFilesThatCanBeCleared": "Du har inga dubbletter som kan rensas",
-  "zoomOutToSeePhotos": "Zooma ut för att se foton"
+  "zoomOutToSeePhotos": "Zooma ut för att se foton",
+  "legacyKitSheetNameJoinerOr": " eller ",
+  "@legacyKitSheetNameJoinerOr": {
+    "description": "Joins the last two sheet holder names in legacyKitSheetStepGetAnother. Keep the surrounding spaces"
+  },
+  "legacyKitSheetNameJoinerList": ", ",
+  "@legacyKitSheetNameJoinerList": {
+    "description": "Joins all but the last two sheet holder names in legacyKitSheetStepGetAnother. Keep the trailing space"
+  },
+  "legacyKitSheetStepVisit": "Besök {url}",
+  "@legacyKitSheetStepVisit": {
+    "description": "Second recovery step",
+    "placeholders": {
+      "url": {
+        "type": "String",
+        "example": "legacy.ente.com"
+      }
+    }
+  },
+  "grantAccess": "Ge åtkomst"
 }

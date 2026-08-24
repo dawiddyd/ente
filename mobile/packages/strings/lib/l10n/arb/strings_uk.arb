@@ -596,11 +596,9 @@
   "@deviceLockEnablePreSteps": {
     "description": "Instructions for enabling device lock"
   },
-  "deviceLockExplanation": "Вимкніть блокування екрана пристрою, коли на передньому плані знаходиться Ente і виконується резервне копіювання. Зазвичай це не потрібно, але може допомогти швидше завершити великі вивантаження і початковий імпорт великих бібліотек.",
   "deviceNotFound": "Пристрій не знайдено",
   "didYouKnow": "Чи знали ви?",
   "digits": "Цифри",
-  "disableAutoLock": "Вимкнути автоблокування",
   "disableDownloadWarningBody": "Переглядачі все ще можуть робити знімки екрана або зберігати копію ваших фотографій за допомогою зовнішніх інструментів",
   "disableDownloadWarningTitle": "Зверніть увагу",
   "disableLinkMessage": "Це вилучить публічне посилання для доступу до «{albumName}».",
@@ -1939,8 +1937,6 @@
   "saveChangesBeforeLeavingQuestion": "Зберегти зміни перед виходом?",
   "saveCollage": "Зберегти колаж",
   "saveCopy": "Зберегти копію",
-  "saveDocumentDescription": "Завантажте важливі документи.",
-  "saveDocumentTitle": "Документ",
   "saveKey": "Зберегти ключ",
   "@saveKey": {
     "description": "Save key button label"

@@ -656,11 +656,9 @@
   "@deviceLockEnablePreSteps": {
     "description": "Instructions for enabling device lock"
   },
-  "deviceLockExplanation": "Išjunkite įrenginio ekrano užraktą, kai „Ente“ yra priekiniame fone ir kuriama atsarginės kopijos. Paprastai to nereikia, bet tai gali padėti sparčiau užbaigti didelius įkėlimus ir pradinį didelių bibliotekų importą.",
   "deviceNotFound": "Įrenginys nerastas.",
   "didYouKnow": "Ar žinojote?",
   "digits": "Skaitmenys",
-  "disableAutoLock": "Išjungti automatinį užraktą",
   "disableBackup": "Išjungti atsaginės kopijos kūrimą",
   "disableDownloadWarningBody": "Žiūrėtojai vis tiek gali daryti ekrano kopijas arba išsaugoti nuotraukų kopijas naudojant išorinius įrankius",
   "disableDownloadWarningTitle": "Atkreipkite dėmesį",

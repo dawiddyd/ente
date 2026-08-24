@@ -813,11 +813,9 @@
   "@deviceLock": {
     "description": "Device lock option title"
   },
-  "deviceLockExplanation": "當 Ente 在前景且正在備份時，停用裝置螢幕鎖定。通常不需要這麼做，但可能有助於大型上傳與大量圖庫初次匯入更快完成。",
   "deviceNotFound": "找不到裝置",
   "didYouKnow": "你知道嗎？",
   "digits": "數位",
-  "disableAutoLock": "停用自動鎖定",
   "disableBackup": "停用備份",
   "disableDownloadWarningBody": "檢視者依然能透過外部工具擷取螢幕畫面，或是儲存您的照片副本",
   "disableDownloadWarningTitle": "請注意",

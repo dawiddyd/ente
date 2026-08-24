@@ -730,11 +730,9 @@
   "@deviceLockEnablePreSteps": {
     "description": "Instructions for enabling device lock"
   },
-  "deviceLockExplanation": "Deshabilita el bloqueo de pantalla del dispositivo cuando Ente está en primer plano y haya una copia de seguridad en curso. Normalmente esto no es necesario, pero puede ayudar a que las grandes cargas y las importaciones iniciales de grandes bibliotecas se completen más rápido.",
   "deviceNotFound": "Dispositivo no encontrado",
   "didYouKnow": "¿Sabías que?",
   "digits": "Dígitos",
-  "disableAutoLock": "Desactivar bloqueo automático",
   "disableDownloadWarningBody": "Los espectadores todavía pueden tomar capturas de pantalla o guardar una copia de tus fotos usando herramientas externas",
   "disableDownloadWarningTitle": "Por favor, ten en cuenta",
   "disableLinkMessage": "Esto eliminará el enlace público para acceder a \"{albumName}\".",
@@ -2367,8 +2365,6 @@
   "saveCode": "Guardar código",
   "saveCollage": "Guardar collage",
   "saveCopy": "Guardar copia",
-  "saveDocumentDescription": "Sube documentos importantes.",
-  "saveDocumentTitle": "Documento",
   "saveKey": "Guardar clave",
   "@saveKey": {
     "description": "Save key button label"

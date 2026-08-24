@@ -572,11 +572,9 @@
   "@deviceLockEnablePreSteps": {
     "description": "Instructions for enabling device lock"
   },
-  "deviceLockExplanation": "Ente uygulaması önplanda calıştığında ve bir yedekleme işlemi devam ettiğinde, cihaz ekran kilidini devre dışı bırakın. Bu genellikle gerekli olmasa da, büyük dosyaların yüklenmesi ve büyük kütüphanelerin başlangıçta içe aktarılması sürecini hızlandırabilir.",
   "deviceNotFound": "Cihaz bulunamadı",
   "didYouKnow": "Biliyor musun?",
   "digits": "Uzunluk",
-  "disableAutoLock": "Otomatik kilidi devre dışı bırak",
   "disableDownloadWarningBody": "Görüntüleyiciler, hala harici araçlar kullanarak ekran görüntüsü alabilir veya fotoğraflarınızın bir kopyasını kaydedebilir. Lütfen bunu göz önünde bulundurunuz",
   "disableDownloadWarningTitle": "Lütfen dikkate alın",
   "disableLinkMessage": "Bu, \"{albumName}\"e erişim için olan genel bağlantıyı kaldıracaktır.",
@@ -1863,8 +1861,6 @@
   "saveCode": "Kodu kaydet",
   "saveCollage": "Kolajı kaydet",
   "saveCopy": "Kopyasını kaydet",
-  "saveDocumentDescription": "Önemli belgeleri yükleyin.",
-  "saveDocumentTitle": "Belge",
   "saveKey": "Anahtarı kaydet",
   "@saveKey": {
     "description": "Save key button label"

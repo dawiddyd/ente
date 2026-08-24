@@ -574,11 +574,9 @@
   "@deviceLockEnablePreSteps": {
     "description": "Instructions for enabling device lock"
   },
-  "deviceLockExplanation": "当 Ente 置于前台且正在进行备份时将禁用设备屏幕锁定。这通常是不需要的，但可能有助于更快地完成大型上传和大型库的初始导入。",
   "deviceNotFound": "未发现设备",
   "didYouKnow": "您知道吗？",
   "digits": "数字",
-  "disableAutoLock": "禁用自动锁定",
   "disableDownloadWarningBody": "查看者仍然可以使用外部工具截图或保存您的照片副本",
   "disableDownloadWarningTitle": "请注意",
   "disableLinkMessage": "这将删除用于访问\"{albumName}\"的公开链接。",
@@ -1970,8 +1968,6 @@
   "saveCode": "保存代码",
   "saveCollage": "保存拼贴",
   "saveCopy": "保存副本",
-  "saveDocumentDescription": "上传重要文档。",
-  "saveDocumentTitle": "文档",
   "saveKey": "保存密钥",
   "@saveKey": {
     "description": "Save key button label"

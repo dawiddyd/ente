@@ -989,8 +989,6 @@
   "@save": {
     "description": "Label for save button"
   },
-  "saveDocumentDescription": "중요한 문서를 업로드하세요.",
-  "saveDocumentTitle": "문서",
   "saveKey": "키 저장하기",
   "@saveKey": {
     "description": "Save key button label"

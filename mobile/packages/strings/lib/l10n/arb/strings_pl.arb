@@ -611,11 +611,9 @@
   "@deviceLockEnablePreSteps": {
     "description": "Instructions for enabling device lock"
   },
-  "deviceLockExplanation": "Wyłącz blokadę ekranu urządzenia, gdy Ente jest na pierwszym planie i w trakcie tworzenia kopii zapasowej. Zwykle nie jest to potrzebne, ale może pomóc w szybszym przesyłaniu i początkowym imporcie dużych bibliotek.",
   "deviceNotFound": "Nie znaleziono urządzenia",
   "didYouKnow": "Czy wiedziałeś/aś?",
   "digits": "Cyfry",
-  "disableAutoLock": "Wyłącz automatyczną blokadę",
   "disableDownloadWarningBody": "Widzowie mogą nadal robić zrzuty ekranu lub zapisywać kopie zdjęć za pomocą programów trzecich",
   "disableDownloadWarningTitle": "Uwaga",
   "disableLinkMessage": "Spowoduje to usunięcie publicznego linku dostępu do \"{albumName}\".",
@@ -2058,8 +2056,6 @@
   "saveCode": "Zapisz kod",
   "saveCollage": "Zapisz kolaż",
   "saveCopy": "Zapisz kopię",
-  "saveDocumentDescription": "Prześlij ważne dokumenty.",
-  "saveDocumentTitle": "Dokument",
   "saveKey": "Zapisz klucz",
   "@saveKey": {
     "description": "Save key button label"

@@ -150,6 +150,10 @@
       "storageAmount": {}
     }
   },
+  "addPage": "Добавить страницу",
+  "@addPage": {
+    "description": "Button to capture another page in the document scanner"
+  },
   "addParticipants": "Добавить участников",
   "addPeopleWidgetPrompt": "Добавьте виджет людей на главный экран, чтобы настроить его здесь.",
   "addPerson": "Добавить человека",
@@ -979,11 +983,9 @@
   "@deviceLockEnablePreSteps": {
     "description": "Instructions for enabling device lock"
   },
-  "deviceLockExplanation": "Отключить блокировку экрана устройства, когда Ente на экране, и выполняется резервное копирование. Обычно это не требуется, но это может ускорить завершение больших загрузок и первоначального импортирования крупных библиотек.",
   "deviceNotFound": "Устройство не найдено",
   "didYouKnow": "Знаете ли вы?",
   "digits": "Цифр",
-  "disableAutoLock": "Отключить автоблокировку",
   "disableBackup": "Отключить резервное копирование",
   "disableDownloadWarningBody": "Зрители всё ещё могут делать скриншоты или сохранять копии ваших фото с помощью внешних инструментов",
   "disableDownloadWarningTitle": "Обратите внимание",
@@ -1179,6 +1181,10 @@
     "placeholders": {
       "email": {}
     }
+  },
+  "emailNotRegistered": "Электронная почта не зарегистрирована.",
+  "@emailNotRegistered": {
+    "description": "Error message when email is not registered"
   },
   "emailUsMessage": "Пожалуйста, напишите нам на {email}",
   "@emailUsMessage": {
@@ -2822,8 +2828,6 @@
   "saveCollage": "Сохранить коллаж",
   "saveContact": "Сохранить контакт",
   "saveCopy": "Сохранить копию",
-  "saveDocumentDescription": "Загрузите важные документы.",
-  "saveDocumentTitle": "Документ",
   "saveKey": "Сохранить ключ",
   "@saveKey": {
     "description": "Save key button label"

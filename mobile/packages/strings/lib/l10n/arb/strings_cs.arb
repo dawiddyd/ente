@@ -780,11 +780,9 @@
   "@deviceLock": {
     "description": "Device lock option title"
   },
-  "deviceLockExplanation": "Deaktivujte zámek obrazovky zařízení, když je Ente v popředí a probíhá zálohování. Toto obvykle není nutné, ale může to pomoci urychlit velké nahrávání a počáteční import velkých knihoven.",
   "deviceNotFound": "Zařízení nebylo nalezeno",
   "didYouKnow": "Věděli jste?",
   "digits": "Číslice",
-  "disableAutoLock": "Vypnout automatické zamknutí",
   "disableDownloadWarningBody": "Diváci mohou stále pořizovat snímky obrazovky nebo ukládat kopii vašich fotografií pomocí externích nástrojů",
   "disableDownloadWarningTitle": "Upozornění",
   "disableLinkMessage": "Toto odstraní veřejný odkaz pro přístup k \"{albumName}\".",
@@ -2597,8 +2595,6 @@
   "saveCollage": "Uložit koláž",
   "saveContact": "Uložit kontakt",
   "saveCopy": "Uložit kopii",
-  "saveDocumentDescription": "Nahrát důležité dokumenty.",
-  "saveDocumentTitle": "Dokument",
   "saveKey": "Uložit klíč",
   "@saveKey": {
     "description": "Save key button label"

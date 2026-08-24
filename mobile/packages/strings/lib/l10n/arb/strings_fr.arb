@@ -906,11 +906,9 @@
   "@deviceLockEnablePreSteps": {
     "description": "Instructions for enabling device lock"
   },
-  "deviceLockExplanation": "Désactiver le verrouillage de l'écran lorsque Ente est au premier plan et qu'une sauvegarde est en cours. Ce n'est normalement pas nécessaire mais cela peut faciliter les gros téléchargements et les premières importations de grandes bibliothèques.",
   "deviceNotFound": "Appareil non trouvé",
   "didYouKnow": "Le savais-tu ?",
   "digits": "Chiffres",
-  "disableAutoLock": "Désactiver le verrouillage automatique",
   "disableBackup": "Désactiver la sauvegarde",
   "disableDownloadWarningBody": "Les observateurs peuvent toujours prendre des captures d'écran ou enregistrer une copie de vos photos en utilisant des outils externes",
   "disableDownloadWarningTitle": "Veuillez remarquer",
@@ -2731,7 +2729,6 @@
   "saveCollage": "Enregistrer le collage",
   "saveContact": "Enregistrer le contact",
   "saveCopy": "Enregistrer une copie",
-  "saveDocumentDescription": "Charger des documents importants.",
   "saveKey": "Enregistrer la clé",
   "@saveKey": {
     "description": "Save key button label"

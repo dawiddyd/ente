@@ -572,10 +572,8 @@
   "@deviceLock": {
     "description": "Device lock option title"
   },
-  "deviceLockExplanation": "Ente ön planda olduqda və yedəkləmə davam etdikdə cihazın ekran kilidini söndürün. Bu normalda lazım deyil, lakin böyük yükləmələrin və böyük kitabxanaların ilkin idxalının daha sürətli tamamlanmasına kömək edə bilər.",
   "deviceNotFound": "Cihaz tapılmadı",
   "didYouKnow": "Bilirdinizmi?",
-  "disableAutoLock": "Avtomatik kilidi söndür",
   "disableDownloadWarningBody": "Nəzərə alın ki, izləyicilər hələ də kənar alətlər vasitəsilə fotoşəkillərinizin ekran görüntüsünü götürə və ya surətini yadda saxlaya bilərlər",
   "disableDownloadWarningTitle": "Qeyd edək ki",
   "disableLinkMessage": "Bu, \"{albumName}\" albomuna giriş üçün olan ictimai linki siləcək.",

@@ -692,11 +692,9 @@
   "@deviceLockEnablePreSteps": {
     "description": "Instructions for enabling device lock"
   },
-  "deviceLockExplanation": "Schakel de schermvergrendeling van het apparaat uit wanneer Ente op de voorgrond is en er een back-up aan de gang is. Dit is normaal gesproken niet nodig, maar kan grote uploads en initiële imports van grote mappen sneller laten verlopen.",
   "deviceNotFound": "Apparaat niet gevonden",
   "didYouKnow": "Wist u dat?",
   "digits": "Cijfers",
-  "disableAutoLock": "Automatisch vergrendelen uitschakelen",
   "disableDownloadWarningBody": "Kijkers kunnen nog steeds screenshots maken of een kopie van je foto's opslaan met behulp van externe tools",
   "disableDownloadWarningTitle": "Let op",
   "disableLinkMessage": "Dit verwijdert de openbare link voor toegang tot \"{albumName}\".",
@@ -2278,7 +2276,6 @@
   "saveCollage": "Sla collage op",
   "saveContact": "Contact opslaan",
   "saveCopy": "Kopie opslaan",
-  "saveDocumentDescription": "Upload belangrijke documenten.",
   "saveOnlyDescription": "Wil je dit opslaan naar je opslagruimte (Downloads map)?",
   "@saveOnlyDescription": {
     "description": "Description text asking user if they want to save to storage (for platforms that don't support sharing)"
