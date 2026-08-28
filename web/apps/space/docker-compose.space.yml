@@ -1,0 +1,31 @@
+# docker-compose.space.yml
+#
+# Run ONLY the Ente Space web app on the server, pulling the prebuilt private
+# image from GitHub Container Registry. This assumes your full Ente stack
+# (museum, postgres, minio, etc.) is already running elsewhere — point
+# ENTE_API_ORIGIN at your museum API (e.g. https://api.example.org).
+#
+# Usage (on the server, after `docker login ghcr.io`):
+#   docker compose -f docker-compose.space.yml up -d
+#
+# Open: http://<server>:3013
+
+services:
+  space-web:
+    # Replace <your-github-user> with the account that owns the GHCR image.
+    image: ghcr.io/<your-github-user>/ente-space-web:latest
+    container_name: ente-space-web
+    restart: unless-stopped
+    ports:
+      - "3013:3013"
+    environment:
+      # Point the Space web app at your existing museum API.
+      ENTE_API_ORIGIN: https://api.example.org
+    # If you run this on the same Docker network as your museum stack, uncomment
+    # and set the network name so they can talk by service name instead of DNS:
+    # networks:
+    #   - ente_default
+
+# networks:
+#   ente_default:
+#     external: true
